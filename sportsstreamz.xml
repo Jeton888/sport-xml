@@ -1167,29 +1167,64 @@ LISTNAME:[COLOR orange][B]TNT Sp0rts.AQ[/B][/COLOR]::LISTSOURCE::https://otte.ca
 </item>
 -->
 <item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Málaga vs. Barcelona[/B][/COLOR] [COLOR orange][B]TSN.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|key_id=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7::</link>
-<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
-<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Málaga vs. Barcelona[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 2 AU.Adaptive[/B][/COLOR]</title>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs. Racing Santander[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 2 AU.Adaptive[/B][/COLOR]</title>
 <link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jag9aprhl1/out/v1/4728f4ca0eea4370a93e6eec5e507032/cenc.mpd|key_id=82192fe015584150e99f67cf605dfca3:e82e6d8608d26a612b7e0ae3e4d838a9::</link>
 <thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Málaga vs. Barcelona[/B][/COLOR] [COLOR orange][B]CAZETV 3 (PT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ui54qo0g6h/out/v1/620e1448188d4bbe9a28d0dd52f45bb7/cenc.mpd|key_id=ba6aca5a550163c38d06646bb50f04e7:516c3b471fce48a5b7a2e5ee7dd505f2::</link>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs Racing Santander[/B][/COLOR] [COLOR orange][B]⚽ SERVER 2 - HD ⚽ [HD][/B][/COLOR]</title>
+<link>https://jsfile.sportslive123.com/user/custom/dialog/userdata.js?main_new-daddylaliga1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
 <thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Málaga vs. Barcelona[/B][/COLOR] [COLOR orange][B]DAZN (EN/ES).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/ykza465hhy/out/v1/92d9dbbf5d69490aafa14cf476632b3f/cenc.mpd|key_id=acc4d93b0f0a2db72f97d5068cf4af3e:6c8a1c20471e606fabb8a31eae233849::</link>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs Racing Santander[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
+<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Flaliga%2F2026-12-12%2Fbet-rac&amp;mode=14</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs Racing Santander[/B][/COLOR]</title>
+<link>damitv://real+betis</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs Racing Santander[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
+<link>pitsport://104000</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs Racing Santander[/B][/COLOR] [COLOR lime][B]1080p_3[/B][/COLOR]</title>
+<link>tim://racing-santander-v-real-betis-401882775</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs Racing Santander[/B][/COLOR] [COLOR lime][B]1080p_4[/B][/COLOR]</title>
+<link>strmfree://soccer/racing-santander-vs-real-betis</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs Racing Santander[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - SD ⚽ [SD][/B][/COLOR]</title>
+<link>https://aws.aristol.win/user/custom/dialog/userloaddata.js?main_new-waslaliga1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Real Betis vs Racing Santander[/B][/COLOR] [COLOR orange][B]⚽ SERVER 3 - SD ⚽ [SD][/B][/COLOR]</title>
+<link>https://d2.techlyhub.win/aws/embed.php?url=main_new-tiklaliga1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
 <thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
 </item>
@@ -2013,43 +2048,43 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 </item>
 -->
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Lecce vs. Sassuolo[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 3 AU.Adaptive[/B][/COLOR]</title>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Como vs. Bologna[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 3 AU.Adaptive[/B][/COLOR]</title>
 <link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd|key_id=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Lecce vs. Sassuolo[/B][/COLOR] [COLOR orange][B]CBS SPORTS GOLAZO NETWORK.Adaptive[/B][/COLOR]</title>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Como vs. Bologna[/B][/COLOR] [COLOR orange][B]CBS SPORTS GOLAZO NETWORK.Adaptive[/B][/COLOR]</title>
 <link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd|key_id=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Lecce vs. Sassuolo[/B][/COLOR] [COLOR orange][B]PARAMOUNT+ (EN/IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/cinpeef6yd/out/v1/8e542aad50c34f69a35ff6389dc1b0db/cenc.mpd|key_id=ffe889457acbb65c369559ab3126de3e:590f67082258f8cebca23c20129d5997::</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Como vs. Bologna[/B][/COLOR] [COLOR orange][B]PARAMOUNT+ (EN/IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zkwranlinq/out/v1/81874221328f4813911ed7c0d65ac374/cenc.mpd|key_id=181276ec2074c071e85d0d22b16475fe:08218bfb57cdf4d83157d356fb336853::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Lecce vs. Sassuolo[/B][/COLOR] [COLOR orange][B]PEACOCK (ES).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t2edqiz6ic/out/v1/0888ddec81c148159b12771efa300285/cenc.mpd|key_id=3c980721a8fdafaadadc68b97ac7ea0f:a4148a6e051a722706457f62fcbb946e::</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Como vs. Bologna[/B][/COLOR] [COLOR orange][B]PEACOCK (ES).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8b6jmhp2p9/out/v1/b337d59c9c74403c979ddf6d44d8abad/cenc.mpd|key_id=3128707e541d642094fe46681d09ef56:baf5124feb1758e5043c1eeb03d3f1fe::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Lecce vs. Sassuolo[/B][/COLOR] [COLOR orange][B]DAZN (IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/8wkec2lfl2/out/v1/252ec132b9764c4b86a59a4ec13a156d/cenc.mpd|key_id=07ba813792aa98227d8d56070d44af50:508af659b9a2ff3e61e8fbd878c78238::</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Como vs. Bologna[/B][/COLOR] [COLOR orange][B]DAZN (EN/IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/bwxetybofa/out/v1/a96995778520493d89c4e4c3994155b3/cenc.mpd|key_id=aad2a9ae57afb9f0a3b8a251a2924323:52517472d2a6b2dac6087567be468908::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Lecce vs. Sassuolo[/B][/COLOR] [COLOR orange][B]DAZN (EN/IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/pfn7tk5gyf/out/v1/cab3ffc5dafb433cbcfc5f643b13c1f3/cenc.mpd|key_id=3fe4eb7367cc602acbc3615a47e1559f:b8a0911d43b38a23963cdd23da1a2d73::</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Como vs. Bologna[/B][/COLOR] [COLOR orange][B]DAZN (IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/k2n6d0tw93/out/v1/c9be5265c8354ae8b1e71b497acdc1a6/cenc.mpd|key_id=9f299f1bde976e311e86d24275cc0482:cc77258a4148ba77eb522990570b3734::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
@@ -2591,22 +2626,29 @@ LISTNAME:[COLOR orange][B]beINSp0rts.Adaptive[/B][/COLOR]::LISTSOURCE:https://a1
 </item>
 -->
 <item>
-<title>[COLOR red][B]LIGUE[/B][/COLOR] [COLOR blue][B]1[/B][/COLOR]:[COLOR white][B]Paris Saint-Germain vs. Paris FC[/B][/COLOR] [COLOR orange][B]BEIN SPORTS USA.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/f9rv4amotd/out/v1/fd0f77790b364c37ae325b9a5104aabb/cenc.mpd|key_id=a52fa74f6df3303a808aa37f36cc42b3:8970d2fe0e83ee1d1dbc97cfe8320236::</link>
+<title>[COLOR red][B]LIGUE[/B][/COLOR] [COLOR blue][B]1[/B][/COLOR]:[COLOR white][B]Angers vs. Strasbourg[/B][/COLOR] [COLOR orange][B]DAZN (EN/FR).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/qpzpnxwn3a/out/v1/5d6295f27c9d4e49b6730f87d063668d/cenc.mpd|key_id=cc97675b6fe65123c8c52002a18c35bd:a87f185f4ea383d5277fac22ba8b4a48::</link>
 <thumbnail>https://i.postimg.cc/65wB5dsk/image.png</thumbnail>
 <fanart>https://i.postimg.cc/pXZR9pRp/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]LIGUE[/B][/COLOR] [COLOR blue][B]1[/B][/COLOR]:[COLOR white][B]Paris Saint-Germain vs. Paris FC[/B][/COLOR] [COLOR orange][B]DAZN (EN/FR).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ddtonwzige/out/v1/ea6e3962658d4c02b9eb8340e2e52543/cenc.mpd|key_id=ba0be0de79671dcd1d5b0180eb59df93:b1b4fa1558739f422d5ff9037b320da6::</link>
+<title>[COLOR red][B]LIGUE[/B][/COLOR] [COLOR blue][B]1[/B][/COLOR]:[COLOR white][B]Brest vs. Troyes[/B][/COLOR] [COLOR orange][B]DAZN (EN/FR).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/gk05tscrky/out/v1/f6c8de2bcaa74dce9e976ca703287c4d/cenc.mpd|key_id=8717bb4ae34533a334033371992f9130:0323088a38807b456e8e93c75dc531ef::</link>
 <thumbnail>https://i.postimg.cc/65wB5dsk/image.png</thumbnail>
 <fanart>https://i.postimg.cc/pXZR9pRp/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]LIGUE[/B][/COLOR] [COLOR blue][B]1[/B][/COLOR]:[COLOR white][B]Paris Saint-Germain vs. Paris FC[/B][/COLOR] [COLOR orange][B]LIGUE 1+ (FR).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd|key_id=7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2::</link>
+<title>[COLOR red][B]LIGUE[/B][/COLOR] [COLOR blue][B]1[/B][/COLOR]:[COLOR white][B]Le Havre AC vs. Le Mans[/B][/COLOR] [COLOR orange][B]DAZN (EN/FR).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/v4ri0nilxx/out/v1/25ba7828f8a344c1a4d0406c7362d546/cenc.mpd|key_id=26232b58325bc48d18931b6c97113971:15b55cbaaad78028ceaed1b6bda4b6c0::</link>
+<thumbnail>https://i.postimg.cc/65wB5dsk/image.png</thumbnail>
+<fanart>https://i.postimg.cc/pXZR9pRp/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LIGUE[/B][/COLOR] [COLOR blue][B]1[/B][/COLOR]:[COLOR white][B]Nice vs. Lens[/B][/COLOR] [COLOR orange][B]DAZN (EN/FR).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/mqa61gicov/out/v1/3ec5f11996a84bffb2a07f31b7881d16/cenc.mpd|key_id=42c3e00db1dd20e09a556dae5b5e7327:db7ae0e97b4d5aed8afdab79f5a66897::</link>
 <thumbnail>https://i.postimg.cc/65wB5dsk/image.png</thumbnail>
 <fanart>https://i.postimg.cc/pXZR9pRp/image.png</fanart>
 </item>
