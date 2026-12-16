@@ -29,7 +29,7 @@
 <thumbnail>https://mullafabz.xyz/HOST/Icons/MatchDayfanart.jpg</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/matchdays.jpg</fanart>
 </item>
-<!--
+
 <item>
 <title>                </title>
 <link>http://google.com</link>
@@ -93,95 +93,7 @@
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 -->
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs. Tottenham Hotspur[/B][/COLOR] [COLOR orange][B]FUBO SPORTS NETWORK CA.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
 
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs. Tottenham Hotspur[/B][/COLOR] [COLOR orange][B]Fubo Sports Network.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/anmbezojlz/out/v1/7371522b52234489a0f43ed2cbe2bd77/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs. Tottenham Hotspur[/B][/COLOR] [COLOR orange][B]USA NETWORK.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://bm-cache01.atnicdn.com/live/edsche/usa_hd/dash/usa_hd.mpd|key_id=2528301d406f268338c28689c988c81a:e99eef5ed70837235073405367690635::</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs. Tottenham Hotspur[/B][/COLOR] [COLOR orange][B]SKY SPORT (DE/EN).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd|key_id=89d173675d41e619d56f412ff239efc0:e99eef5ed70837235073405367690635::</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Tottenham Hotspur[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - HD ⚽ [HD][/B][/COLOR]</title>
-<link>https://jsfile.sportslive123.com/user/custom/dialog/userdata.js?main_new-daddyepl1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Tottenham Hotspur[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
-<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fpl%2F2026-12-14%2Fhul-tot&amp;mode=14</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Tottenham Hotspur[/B][/COLOR]</title>
-<link>damitv://hull+city</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Tottenham Hotspur[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
-<link>$doregex[get_sxstream]|Referer=https://gooz.aapmains.net/new-stream-embed/&amp;User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0</link>
-<regex>
-<name>get_sxstream</name>
-<expres>source: .*[",'](.*aHR0.*?)[",']</expres>
-<page>https://gooz.aapmains.net/new-stream-embed/62628</page>
-<referer>https://gooz.aapmains.net/</referer>
-</regex>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Tottenham Hotspur[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
-<link>pitsport://104081</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Tottenham Hotspur[/B][/COLOR] [COLOR lime][B]1080p_3[/B][/COLOR]</title>
-<link>pitsport://104254</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Tottenham Hotspur[/B][/COLOR] [COLOR lime][B]1080p_4[/B][/COLOR]</title>
-<link>tim://tottenham-hotspur-v-hull-city-401879205</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
-
-<item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Tottenham Hotspur[/B][/COLOR] [COLOR lime][B]1080p_5[/B][/COLOR]</title>
-<link>strmfree://soccer/tottenham-hotspur-vs-hull-city</link>
-<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
-<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
-</item>
 <!--
 <item>
 <title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Leeds United[/B][/COLOR] [COLOR orange][B]Adaptive.Links[/B][/COLOR]</title>
@@ -357,7 +269,76 @@ LISTNAME:[COLOR orange][B]TNT Sp0rts.AQ[/B][/COLOR]::LISTSOURCE::https://otte.ca
 <thumbnail>https://mullafabz.xyz/HOST/Icons/Match-Dayfanat.jpg</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/matchdays.jpg</fanart>
 </item>
+-->
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs. Bradford[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 3 AU.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd|key_id=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4::</link>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
 
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs. Bradford[/B][/COLOR] [COLOR orange][B]Paramount+.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/woiriovsyb/out/v1/2769590cac51405cba5c1bfe247f4e38/cenc.mpd|key_id=b76d582ce683dd7915a8aaf5eab2d968:bf491f6358d4420cb58419ddbc2f82c2::</link>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs Bradford City[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - HD ⚽ [HD][/B][/COLOR]</title>
+<link>https://jsfile.sportslive123.com/user/custom/dialog/userdata.js?main_new-daddyefl1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs Bradford City[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
+<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fcarabao-cup%2F2026-12-15%2Fmci-bra&amp;mode=14</link>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs Bradford City[/B][/COLOR]</title>
+<link>damitv://manchester+city</link>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs Bradford City[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
+<link>$doregex[get_sxstream]|Referer=https://gooz.aapmains.net/new-stream-embed/&amp;User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0</link>
+<regex>
+<name>get_sxstream</name>
+<expres>source: .*[",'](.*aHR0.*?)[",']</expres>
+<page>https://gooz.aapmains.net/new-stream-embed/62673</page>
+<referer>https://gooz.aapmains.net/</referer>
+</regex>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs Bradford City[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
+<link>pitsport://104243</link>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs Bradford City[/B][/COLOR] [COLOR lime][B]1080p_3[/B][/COLOR]</title>
+<link>tim://bradford-city-v-manchester-city-carabao-401932185</link>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs Bradford City[/B][/COLOR] [COLOR lime][B]1080p_4[/B][/COLOR]</title>
+<link>strmfree://soccer/bradford-city-vs-manchester-city</link>
+<thumbnail>https://dailycannon.com/static/uploads/2017/09/carabao-cup.jpg</thumbnail>
+<fanart>https://e0.365dm.com/20/12/2048x1152/skysports-carabao-cup-trophy_5214987.jpg</fanart>
+</item>
+<!--
 <item>
 <title>[COLOR green][B]CARABAO[/B][/COLOR] [COLOR red][B]CUP[/B][/COLOR]:[COLOR white][B]Manchester City vs Brighton & Hove Albion[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - HD ⚽ [HD][/B][/COLOR]</title>
 <link>https://jsfile.sportslive123.com/user/custom/dialog/userdata.js?main_new-daddyefl1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36</link>
@@ -1172,40 +1153,7 @@ LISTNAME:[COLOR orange][B]TNT Sp0rts.AQ[/B][/COLOR]::LISTSOURCE::https://otte.ca
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
 </item>
 -->
-<item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Espanyol vs. Celta Vigo[/B][/COLOR] [COLOR orange][B]PREMIER SPORTS 1 UK.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd|key_id=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f::</link>
-<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
-<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
-</item>
 
-<item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Espanyol vs. Celta Vigo[/B][/COLOR] [COLOR orange][B]ESPN DEPORTES (ES).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd|key_id=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7::</link>
-<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
-<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Espanyol vs. Celta Vigo[/B][/COLOR] [COLOR orange][B]CAZETV (PT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dftidtyzam/out/v1/9831c30f5dbe4d36810b62714432ecdb/cenc.mpd|key_id=1223d5105392cabf1bb9c2c1fdf6539a:340b409f4b8f78a343e0363a7938df38::</link>
-<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
-<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Espanyol vs. Celta Vigo[/B][/COLOR] [COLOR orange][B]DAZN (ES/EN).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/byyqyqnkya/out/v1/f9c3724fdc27439f8900e23847d36237/cenc.mpd|key_id=5c6f028f926042c7e2b1bf941617a77f:f0c9ba7e229545e8faf12eb2152f5a67::</link>
-<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
-<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Espanyol vs. Celta Vigo[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 2 AU.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jag9aprhl1/out/v1/4728f4ca0eea4370a93e6eec5e507032/cenc.mpd|key_id=82192fe015584150e99f67cf605dfca3:e82e6d8608d26a612b7e0ae3e4d838a9::</link>
-<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
-<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
-</item>
 <!--
 #LISTNAME:[COLOR orange][B]Premier Sports.Adaptive[/B][/COLOR]::LISTSOURCE:https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|key_id=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19::
 
@@ -1462,6 +1410,172 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 </regex>
 <thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+-->
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Antequera CF vs. Villarreal[/B][/COLOR] [COLOR orange][B]DAZN.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lcdz72ujl8/out/v1/70980f49aa9244b593b47201d3181ddc/cenc.mpd|key_id=3ac43001e4f34af8cadbe2617d3e83fd:32b51a972110ad4b9db20abedc5ede80::</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Antequera CF vs Villarreal[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - HD ⚽ [HD][/B][/COLOR]</title>
+<link>http://193.47.62.43/hls/FOOOQQQQ.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36|Origin=http://www.fawanews.sc</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Antequera CF vs Villarreal[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
+<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fcopa-del-rey%2F2026-12-15%2Fant-vil&amp;mode=14</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Antequera CF vs Villarreal[/B][/COLOR]</title>
+<link>damitv://antequera+cf</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Antequera CF vs Villarreal[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
+<link>$doregex[get_sxstream]|Referer=https://gooz.aapmains.net/new-stream-embed/&amp;User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0</link>
+<regex>
+<name>get_sxstream</name>
+<expres>source: .*[",'](.*aHR0.*?)[",']</expres>
+<page>https://gooz.aapmains.net/new-stream-embed/62676</page>
+<referer>https://gooz.aapmains.net/</referer>
+</regex>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Antequera CF vs Villarreal[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
+<link>strmfree://soccer/villarreal-vs-antequera-cf</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Cartagena vs. Sevilla[/B][/COLOR] [COLOR orange][B]DAZN.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/lobg1n74xa/out/v1/4395a32ee38741898b84c0c8c7fd5937/cenc.mpd|key_id=ed6b8f48d8de00408bc0f9b948aaa091:eb34761f1bd2a9ee0ba4d873264749f2::</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]FC Cartagena vs Sevilla[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - HD ⚽ [HD][/B][/COLOR]</title>
+<link>https://jsfile.sportslive123.com/user/custom/dialog/viki_hokey.js?id=1201dd492d3f0ef3|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/160.0.0.0 Safari/537.36|Origin=https://matchli.st</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]FC Cartagena vs Sevilla[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
+<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fcopa-del-rey%2F2026-12-15%2Fcar-sev&amp;mode=14</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]FC Cartagena vs Sevilla[/B][/COLOR]</title>
+<link>damitv://fc+cartagena</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]FC Cartagena vs Sevilla[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
+<link>strmfree://soccer/sevilla-vs-fc-cartagena</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs. Barcelona[/B][/COLOR] [COLOR orange][B]DAZN.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/tjmqhe0orj/out/v1/ef2e008f372e4ee4ba61a8040ae1a5d7/cenc.mpd|key_id=79393b2a1456a6fd374898c7a6866294:8ad8654ed8796f94918509fbfc2cd733::</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs. Barcelona[/B][/COLOR] [COLOR orange][B]PREMIER SPORTS 1 UK.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd|key_id=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f::</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs. Barcelona[/B][/COLOR] [COLOR orange][B]PREMIER SPORTS 1 UK #2.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd|key_id=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f::</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs. Barcelona[/B][/COLOR] [COLOR orange][B]TVE LA1 (ES).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/c7di7zkdor/out/v1/f7d5b356e048494a8325563e8916d50b/cenc.mpd|key_id=745cd6ec34a58f2f7ac2af35dc3da6d2:ae008f1e47e6567fe4201a6ff8f1ae54::</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs Barcelona[/B][/COLOR] [COLOR orange][B]⚽ SERVER 2 - HD ⚽ [HD][/B][/COLOR]</title>
+<link>https://jsfile.sportslive123.com/user/custom/dialog/userdata.js?main_new-daddycopa1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs Barcelona[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
+<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fcopa-del-rey%2F2026-12-15%2Fzar-bar&amp;mode=14</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs Barcelona[/B][/COLOR]</title>
+<link>damitv://real+zaragoza</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs Barcelona[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
+<link>$doregex[get_sxstream]|Referer=https://gooz.aapmains.net/new-stream-embed/&amp;User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0</link>
+<regex>
+<name>get_sxstream</name>
+<expres>source: .*[",'](.*aHR0.*?)[",']</expres>
+<page>https://gooz.aapmains.net/new-stream-embed/62675</page>
+<referer>https://gooz.aapmains.net/</referer>
+</regex>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs Barcelona[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
+<link>strmfree://soccer/barcelona-vs-real-zaragoza</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs Barcelona[/B][/COLOR] [COLOR orange][B]⚽ SERVER 4 - SD ⚽ [SD][/B][/COLOR]</title>
+<link>https://aws.aristol.win/user/custom/dialog/userloaddata.js?main_new-wascopa1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
+</item>
+
+<item>
+<title>[COLOR gold][B]COPA[/B][/COLOR] [COLOR pink][B]DEL REY[/B][/COLOR]:[COLOR white][B]Real Zaragoza vs Barcelona[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - HD ⚽ [HD][/B][/COLOR]</title>
+<link>https://d2.techlyhub.win/aws/embed.php?url=main_new-tikcopa1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
+<thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
+<fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
 </item>
 <!--
 <item>
@@ -1945,7 +2059,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 <thumbnail>https://i.imgur.com/G5ZSIYs.jpg</thumbnail>
 <fanart>https://blog.cpdfootball.de/wp-content/uploads/2019/05/dfb-pokal-1280x720.jpg</fanart>
 </item>
--->
+<!---->-->
 <item>
 <title>                           </title>
 <link>.</link>
@@ -2007,47 +2121,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 -->
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Juventus vs. Monza[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 3 AU.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd|key_id=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4::</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
 
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Juventus vs. Monza[/B][/COLOR] [COLOR orange][B]CBS SPORTS GOLAZO NETWORK.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd|key_id=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861::</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Juventus vs. Monza[/B][/COLOR] [COLOR orange][B]DAZN (EN/IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/lzmwl0yjod/out/v1/91527db270a04d9ab79daf45d184557f/cenc.mpd|key_id=828052c2ef7402be2b045dcec9517cc2:52a25c68d100d59160045519b51ae9d9::</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Juventus vs. Monza[/B][/COLOR] [COLOR orange][B]DAZN (IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/w6twxxjesg/out/v1/b4362a7fcb274ba3a756a869861ec588/cenc.mpd|key_id=f87ceeaea1e80f227d0c81426bfc47d8:32b0e4163a80f46be315638ac67a9765::</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Juventus vs. Monza[/B][/COLOR] [COLOR orange][B]PARAMOUNT+ (EN/IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/x6ustlibvt/out/v1/c0f9cb33e6f54c598c78c3b0588ec476/cenc.mpd|key_id=494771c29746a9de669b774a803a706e:098629d2c77b6a86e9a4f9adc7225466::</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Juventus vs. Monza[/B][/COLOR] [COLOR orange][B]PEACOCK (ES).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/auw1os6evx/out/v1/78f61e269ab147a2822960b8c22db4e5/cenc.mpd|key_id=9244520191458e15121823995bfa4ad3:81b4ed6e5801c8b526f29c6b341ec5b6::</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
 <!--
 <item>
 <title>[COLOR red][B]Serie[/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]AC Milan vs Lecce[/B][/COLOR] [COLOR orange][B]Sports.1080p[/B][/COLOR]</title>
@@ -2485,44 +2559,59 @@ LISTNAME:[COLOR orange][B]beINSp0rts.Adaptive[/B][/COLOR]::LISTSOURCE:https://a1
 <thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
 <fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
 </item>
-
+-->
 <item>
-<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Como vs Cremonese[/B][/COLOR]</title>
-<link>damitv://como</link>
+<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Bologna vs. Palermo[/B][/COLOR] [COLOR orange][B]Paramount+.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/p29ke1zoz1/out/v1/deed53786e9f4f5ea9fd6823a9d0da00/cenc.mpd|key_id=4fd8cdb9690dd657f5b3c9e3a65a1fa6:5956caefa33946be36ddb1c42ea4ebc9::</link>
 <thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
 <fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Como vs Cremonese[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
-<link>$doregex[get_sxstream]|Referer=https://gooz.aapmains.net/new-stream-embed/&amp;User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0</link>
-<regex>
-<name>get_sxstream</name>
-<expres>source: .*[",'](.*aHR0.*?)[",']</expres>
-<page>https://gooz.aapmains.net/new-stream-embed/61662</page>
-<referer>https://gooz.aapmains.net/</referer>
-</regex>
+<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Bologna vs. Palermo[/B][/COLOR] [COLOR orange][B]FUBO SPORTS NETWORK CA.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
 <thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
 <fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Como vs Cremonese[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
-<link>strmfree://soccer/cremonese-vs-como</link>
+<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Bologna vs. Palermo[/B][/COLOR] [COLOR orange][B]DAZN (DE).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fw21hw16wn/out/v1/e4bc1d6725fc4b4ca7a78df3488f5f7f/cenc.mpd|key_id=710e667229ad748adcb86b98d8b82169:4ba55f69bb80b49567b561788bde3b7c::</link>
 <thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
 <fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Como vs Cremonese[/B][/COLOR] [COLOR orange][B]⚽ SERVER 2 - FHD ⚽ [FHD][/B][/COLOR]</title>
-<link>https://jsfile.sportslive123.com/user/custom/dialog/userdata.js?main_new-daddycopa1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36</link>
+<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Bologna vs. Palermo[/B][/COLOR] [COLOR orange][B]ITALIA 1 (IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd|key_id=00f9f3c0783536b8ee91704e23b78016:bfd04d6f544c9cc4d35cb13ab6778587::</link>
 <thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
 <fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Como vs Cremonese[/B][/COLOR] [COLOR orange][B]⚽ SERVER 3 - HD ⚽ [HD][/B][/COLOR]</title>
-<link>https://d2.techlyhub.win/aws/embed.php?url=main_new-tikcopa1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36</link>
+<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Bologna vs Palermo[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - SD ⚽ [SD][/B][/COLOR]</title>
+<link>https://aws.aristol.win/user/custom/dialog/userloaddata.js?main_new-wasse1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
+<thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
+<fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Bologna vs Palermo[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
+<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fcoppa-italia%2F2026-12-15%2Fbol-pal&amp;mode=14</link>
+<thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
+<fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Bologna vs Palermo[/B][/COLOR]</title>
+<link>damitv://bologna</link>
+<thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
+<fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR green][B]COPPA[/B][/COLOR] [COLOR red][B]ITALIA[/B][/COLOR]:[COLOR white][B]Bologna vs Palermo[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
+<link>strmfree://soccer/palermo-vs-bologna</link>
 <thumbnail>https://i.imgur.com/2mwD3y6.jpg</thumbnail>
 <fanart>https://www.inter.it/media/downloads/2021/2021_11_17_10_19_26Tabellone_CoppaItalia_ottavi.jpg</fanart>
 </item>
@@ -4286,3 +4375,4 @@ v
 <thumbnail>https://png.pngtree.com/png-clipart/20190520/original/pngtree-uefa-nations-league-logo-png-image_3643123.jpg</thumbnail>
 <fanart>https://www.socios.com/wp-content/uploads/2024/02/UEFA-Nations-League_.jpg</fanart>
 </item>
+-->
