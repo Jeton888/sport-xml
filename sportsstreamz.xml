@@ -29,7 +29,7 @@
 <thumbnail>https://mullafabz.xyz/HOST/Icons/MatchDayfanart.jpg</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/matchdays.jpg</fanart>
 </item>
-<!--
+
 <item>
 <title>                </title>
 <link>http://google.com</link>
@@ -93,7 +93,102 @@
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 -->
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs. Manchester United[/B][/COLOR] [COLOR orange][B]FUBO SPORTS NETWORK CA.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
 
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs. Manchester United[/B][/COLOR] [COLOR orange][B]Fubo Sports Network.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs. Manchester United[/B][/COLOR] [COLOR orange][B]Peacock Premium Plus.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs. Manchester United[/B][/COLOR] [COLOR orange][B]NBC.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|key_id=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e::</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs. Manchester United[/B][/COLOR] [COLOR orange][B]SKY SPORT (DE/EN).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd|key_id=89d173675d41e619d56f412ff239efc0:45ff2134fe6dd71c9129c4da14888301::</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Manchester United[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - SD ⚽ [SD][/B][/COLOR]</title>
+<link>https://d2.techlyhub.win/aws/embed.php?url=main_new-tikepl1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Manchester United[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
+<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fpl%2F2026-12-20%2Fars-mun&amp;mode=14</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Manchester United[/B][/COLOR]</title>
+<link>damitv://arsenal</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Manchester United[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
+<link>$doregex[get_sxstream]|Referer=https://gooz.aapmains.net/new-stream-embed/&amp;User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0</link>
+<regex>
+<name>get_sxstream</name>
+<expres>source: .*[",'](.*aHR0.*?)[",']</expres>
+<page>https://gooz.aapmains.net/new-stream-embed/63040</page>
+<referer>https://gooz.aapmains.net/</referer>
+</regex>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Manchester United[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
+<link>pitsport://104232</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Manchester United[/B][/COLOR] [COLOR lime][B]1080p_3[/B][/COLOR]</title>
+<link>pitsport://104288</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Manchester United[/B][/COLOR] [COLOR lime][B]1080p_4[/B][/COLOR]</title>
+<link>tim://manchester-united-v-arsenal-401879204</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Manchester United[/B][/COLOR] [COLOR lime][B]1080p_5[/B][/COLOR]</title>
+<link>strmfree://soccer/manchester-united-vs-arsenal</link>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
 <!--
 <item>
 <title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Arsenal vs Leeds United[/B][/COLOR] [COLOR orange][B]Adaptive.Links[/B][/COLOR]</title>
@@ -1089,29 +1184,71 @@ LISTNAME:[COLOR orange][B]TNT Sp0rts.AQ[/B][/COLOR]::LISTSOURCE::https://otte.ca
 </item>
 -->
 <item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Rayo Vallecano vs. Málaga[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 2 AU.Adaptive[/B][/COLOR]</title>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 3 AU.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd|key_id=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4::</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]CBS SPORTS GOLAZO NETWORK.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd|key_id=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861::</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]PARAMOUNT+ (EN/IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/njy5gshiby/out/v1/c2871739e620460b9fb4e8ca2392b257/cenc.mpd|key_id=9dec125e953486a943ec0e5d6b8d4a80:462ce68cc0c63bbc717dbfd219dcff5e::</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]PEACOCK (ES).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/crjfnzgvpl/out/v1/01dc85d204cd4ab1ab809418b45e793c/cenc.mpd|key_id=adda8bf2aed3c69d318bed1269842a76:3b771074483bd9c589f06e808471eb2e::</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]DAZN (IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/1preuk0zom/out/v1/4de382138f454daabead942395f72a13/cenc.mpd|key_id=ac2ed7df8a0b107e18a824763a205c8c:86d6129974468e3f48d76ff7c79cf161::</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]DAZN (EN/IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wmh9vkk9li/out/v1/8beb3bcb2c85486aa7e86436f9368551/cenc.mpd|key_id=427ea4c8f6bf45c19b82c9d6ec37ddd6:1f7c48e7d3193100a0db9a56d9b6edcd::</link>
+<thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
+<fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Alavés vs. Elche[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 2 AU.Adaptive[/B][/COLOR]</title>
 <link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/jag9aprhl1/out/v1/4728f4ca0eea4370a93e6eec5e507032/cenc.mpd|key_id=82192fe015584150e99f67cf605dfca3:e82e6d8608d26a612b7e0ae3e4d838a9::</link>
 <thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Rayo Vallecano vs. Málaga[/B][/COLOR] [COLOR orange][B]PREMIER SPORTS 1 UK.Adaptive[/B][/COLOR]</title>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Alavés vs. Elche[/B][/COLOR] [COLOR orange][B]PREMIER SPORTS 1 UK.Adaptive[/B][/COLOR]</title>
 <link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd|key_id=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f::</link>
 <thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Rayo Vallecano vs. Málaga[/B][/COLOR] [COLOR orange][B]PREMIER SPORTS 1 UK #2.Adaptive[/B][/COLOR]</title>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Alavés vs. Elche[/B][/COLOR] [COLOR orange][B]PREMIER SPORTS 1 UK #2.Adaptive[/B][/COLOR]</title>
 <link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd|key_id=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f::</link>
 <thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Rayo Vallecano vs. Málaga[/B][/COLOR] [COLOR orange][B]DAZN (ES/EN).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/yxfoooobra/out/v1/8b97f58300ae4ffeb0e3330b3b223bbe/cenc.mpd|key_id=6cbfdcc1f1b891383d1b4799b2e855ae:b77e9ec06fc019d88fc04f66fba940e1::</link>
+<title>[COLOR red][B]LA[/B][/COLOR] [COLOR yellow][B]LIGA[/B][/COLOR]:[COLOR white][B]Alavés vs. Elche[/B][/COLOR] [COLOR orange][B]DAZN (ES/EN).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wzxdquqw8q/out/v1/0fdf9c41f5954580a21d7d76aca1a47b/cenc.mpd|key_id=87421dac5e17c4701bcf60296fff3f11:2c8899a5846205797283c1522bf1756f::</link>
 <thumbnail>https://i.imgur.com/JN7fUZW.jpg</thumbnail>
 <fanart>http://i.imgur.com/yIRAULw.jpg</fanart>
 </item>
@@ -1522,7 +1659,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 <thumbnail>https://www.unionrayo.es/wp-content/uploads/2021/01/copa-del-rey.jpg</thumbnail>
 <fanart>https://i2.wp.com/sportsfinding.com/wp-content/uploads/2020/01/15798535722278.jpg?fit=600%2C400&ssl=1&resize=1280%2C720</fanart>
 </item>
---><!--
+--><!---->
 <item>
 <title>                           </title>
 <link>.</link>
@@ -1553,7 +1690,26 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 <fanart>https://tomorrow.dfl.de/wp-content/uploads/2018/01/Bild3.jpg</fanart>
 </item>
 -->
+<item>
+<title>[COLOR red][B]BUNDES[/B][/COLOR] [COLOR blue][B]LIGA[/B][/COLOR]:[COLOR white][B]Schalke 04 vs. Borussia Mönchengladbach[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 1 AU.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ahhop66npg/out/v1/62dd3099ebe94506a623dd14d5cf2809/cenc.mpd|key_id=f40a9d26f46a7376dd8e626901255195:bf0dbe6d2fc681002d3d90652a3fbcee::</link>
+<thumbnail>https://mullafabz.xyz/HOST/Icons/bundesligaicon.png</thumbnail>
+<fanart>https://tomorrow.dfl.de/wp-content/uploads/2018/01/Bild3.jpg</fanart>
+</item>
 
+<item>
+<title>[COLOR red][B]BUNDES[/B][/COLOR] [COLOR blue][B]LIGA[/B][/COLOR]:[COLOR white][B]Schalke 04 vs. Borussia Mönchengladbach[/B][/COLOR] [COLOR orange][B]DAZN (DE).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/izmipfd5un/out/v1/53c99228bc074fa8aab564dc5fe47bef/cenc.mpd|key_id=1228acbfb752965b415269a0bffb58d8:734b0abdbcfec06d1a1a31274c0f39df::</link>
+<thumbnail>https://mullafabz.xyz/HOST/Icons/bundesligaicon.png</thumbnail>
+<fanart>https://tomorrow.dfl.de/wp-content/uploads/2018/01/Bild3.jpg</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]BUNDES[/B][/COLOR] [COLOR blue][B]LIGA[/B][/COLOR]:[COLOR white][B]Schalke 04 vs. Borussia Mönchengladbach[/B][/COLOR] [COLOR orange][B]PEACOCK (ES).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/izmipfd5un/out/v1/53c99228bc074fa8aab564dc5fe47bef/cenc.mpd|key_id=1228acbfb752965b415269a0bffb58d8:734b0abdbcfec06d1a1a31274c0f39df::</link>
+<thumbnail>https://mullafabz.xyz/HOST/Icons/bundesligaicon.png</thumbnail>
+<fanart>https://tomorrow.dfl.de/wp-content/uploads/2018/01/Bild3.jpg</fanart>
+</item>
 <!--
 <item>
 <title>[COLOR red][B]DFB[/B][/COLOR] [COLOR blue][B]POKAL[/B][/COLOR]:[COLOR white][B]Bayern Munich vs. VfB Stuttgart[/B][/COLOR] [COLOR orange][B]Sp0rt.1080p[/B][/COLOR]</title>
@@ -1762,84 +1918,43 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1
 </item>
 -->
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs. Bologna[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 3 AU.Adaptive[/B][/COLOR]</title>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]BEIN SPORTS 3 AU.Adaptive[/B][/COLOR]</title>
 <link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/iwybdhwci8/out/v1/825bc872edec45aa8afc062a9e3e31ce/cenc.mpd|key_id=511e6d6f131de1cd54f4f6cca4a46235:6f31a81660731b0e73c361fd1d109ba4::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs. Bologna[/B][/COLOR] [COLOR orange][B]FUBO SPORTS NETWORK CA.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]CBS SPORTS GOLAZO NETWORK.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rbem8rorcw/out/v1/5318821e2c3c44c2a439681b9aa86e9b/cenc.mpd|key_id=d9623774ac5c8c351aafe97c5fe70267:5164e6d05164a2d65fa8fcc962aa4861::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs. Bologna[/B][/COLOR] [COLOR orange][B]PARAMOUNT+ (EN/IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/1mdxsogaqh/out/v1/a1e2c2afdccd41899b2e00d1e55c61e1/cenc.mpd|key_id=cd54f4cafa5b59fd8d071b6637154ad9:fdd54609df7e0f7bf34828f08d76a935::</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]PARAMOUNT+ (EN/IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/njy5gshiby/out/v1/c2871739e620460b9fb4e8ca2392b257/cenc.mpd|key_id=9dec125e953486a943ec0e5d6b8d4a80:462ce68cc0c63bbc717dbfd219dcff5e::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs. Bologna[/B][/COLOR] [COLOR orange][B]PEACOCK (ES).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/5qvinkm5d9/out/v1/3dae95ef8c5b4218a452bfa274af6152/cenc.mpd|key_id=9d0a42b741f9299eee86d4db1105f21d:545fe7129784217c2c53047c97f05ae2::</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]PEACOCK (ES).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/crjfnzgvpl/out/v1/01dc85d204cd4ab1ab809418b45e793c/cenc.mpd|key_id=adda8bf2aed3c69d318bed1269842a76:3b771074483bd9c589f06e808471eb2e::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs. Bologna[/B][/COLOR] [COLOR orange][B]DAZN (IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/l5wuwp9zc8/out/v1/6472df97cef54c5ab2fb94f1ad1ffa84/cenc.mpd|key_id=d234fd8eb411d073822adea0775fc44a:3b721114099e9fc3d3ba3df70604c4c9::</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]DAZN (IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/1preuk0zom/out/v1/4de382138f454daabead942395f72a13/cenc.mpd|key_id=ac2ed7df8a0b107e18a824763a205c8c:86d6129974468e3f48d76ff7c79cf161::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
 
 <item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs. Bologna[/B][/COLOR] [COLOR orange][B]DAZN (EN/IT).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/udoa09zxq1/out/v1/ac56a9ebb40e4b918e8f5fd06add686e/cenc.mpd|key_id=fb54afce2687321a0cffce117f6875aa:0339cf127f1c641e8e443ce8a6166bc9::</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs Bologna[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - SD ⚽ [SD][/B][/COLOR]</title>
-<link>https://d2.techlyhub.win/aws/embed.php?url=main_new-tikse1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs Bologna[/B][/COLOR]</title>
-<link>damitv://fiorentina</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs Bologna[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
-<link>$doregex[get_sxstream]|Referer=https://gooz.aapmains.net/new-stream-embed/&amp;User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0</link>
-<regex>
-<name>get_sxstream</name>
-<expres>source: .*[",'](.*aHR0.*?)[",']</expres>
-<page>https://gooz.aapmains.net/new-stream-embed/63020</page>
-<referer>https://gooz.aapmains.net/</referer>
-</regex>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs Bologna[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
-<link>pitsport://104209</link>
-<thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
-<fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
-</item>
-
-<item>
-<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Fiorentina vs Bologna[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
-<link>strmfree://soccer/bologna-vs-fiorentina</link>
+<title>[COLOR red][B]Serie[/B][/COLOR] [COLOR yellow][B]A[/B][/COLOR]:[COLOR white][B]Genoa vs. Udinese[/B][/COLOR] [COLOR orange][B]DAZN (EN/IT).Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wmh9vkk9li/out/v1/8beb3bcb2c85486aa7e86436f9368551/cenc.mpd|key_id=427ea4c8f6bf45c19b82c9d6ec37ddd6:1f7c48e7d3193100a0db9a56d9b6edcd::</link>
 <thumbnail>https://i.imgur.com/TKGrz4e.png</thumbnail>
 <fanart>https://mullafabz.xyz/HOST/Icons/seriafan.png</fanart>
 </item>
