@@ -69,11 +69,27 @@
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
-
+--><!--
 <item>
-<title>[COLOR red][B]PL[/B][/COLOR]:[COLOR white][B]ALL GAMES CLICK HERE[/B][/COLOR] [COLOR orange][B]SERVER 1 - 1080p[/B][/COLOR]</title>
+<title>[COLOR red][B]PL[/B][/COLOR]:[COLOR white][B]ALL GAMES CLICK HERE[/B][/COLOR] [COLOR orange][B]SERVER 1 - 1080p1[/B][/COLOR]</title>
 <url>dummy</url>
 <externallink>plugin://plugin.video.Rising.Tides/?url=Football&amp;tag=Premier+League&amp;mode=75</externallink>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]PL[/B][/COLOR]:[COLOR white][B]ALL GAMES CLICK HERE[/B][/COLOR] [COLOR orange][B]SERVER 1 - 1080p2[/B][/COLOR]</title>
+<url>dummy</url>
+<externallink>plugin://plugin.video.Rising.Tides/?url=all%7Cleague%3Apremier+league&mode=81</externallink>
+<thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
+<fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
+</item>
+
+<item>
+<title>[COLOR red][B]PL[/B][/COLOR]:[COLOR white][B]ALL GAMES CLICK HERE[/B][/COLOR] [COLOR orange][B]SERVER 1 - 1080p3[/B][/COLOR]</title>
+<url>dummy</url>
+<externallink>plugin://plugin.video.Rising.Tides/?url=soccer%7Cleague%3Apremier+league&mode=96</externallink>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
@@ -94,54 +110,54 @@
 </item>
 -->
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs. Leeds United[/B][/COLOR] [COLOR orange][B]1Fubo Sports Network 2.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/t8yiqifbxt/out/v1/c47b141c14d041398b261ebd143aea6d/cenc.mpd|key_id=e09a0900100e5ac77d4adb45a602a86b:7da511a38053d3e150d38f47ac7d8298::</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs. Liverpool[/B][/COLOR] [COLOR orange][B]NBC.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd|key_id=36a385124dcdfb2f0969935065e03afa:ccecd65514dff22eae493b975ccf9a9e::</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs. Leeds United[/B][/COLOR] [COLOR orange][B]2TNT SPORTS 1 UK.Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|key_id=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749::</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR] [COLOR orange][B]FUBO SPORTS NETWORK CA.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs. Leeds United[/B][/COLOR] [COLOR orange][B]3SKY SPORT (DE/EN).Adaptive[/B][/COLOR]</title>
-<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/nosva3oyxg/out/v1/4161afd5e4de4dbf9091ff191780c5a9/cenc.mpd|key_id=89d173675d41e619d56f412ff239efc0:d02feac8a999bd06bf4059bf33411749::</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR] [COLOR orange][B]NBC 1.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|key_id=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1::</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs Leeds United[/B][/COLOR] [COLOR orange][B]⚽ SERVER 1 - HD ⚽ [HD][/B][/COLOR]</title>
-<link>https://aws.aristol.win/user/custom/dialog/userloaddata.js?main_new-wasepl1|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR] [COLOR orange][B]NBC 3.Adaptive[/B][/COLOR]</title>
+<link>LISTNAME:[COLOR orange][B]Adaptive[/B][/COLOR]::LISTSOURCE:https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vdvoy68xd0/out/v1/e20553bb54a2432380925bb88b27b466/cenc.mpd|key_id=6430e07d1e9b61ec5ad6d162e900f8cd:00a050917bf6606ef26749bb34dea0bf::</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs Leeds United[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
-<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fpl%2F2026-12-26%2Favl-lee&amp;mode=14</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR] [COLOR lime][B]1080p_1[/B][/COLOR]</title>
+<link>plugin://plugin.video.Rising.Tides/?url=taifood%3A%2F%2Fpl%2F2026-12-26%2Fhul-liv&amp;mode=14</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs Leeds United[/B][/COLOR]</title>
-<link>damitv://aston+villa</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR]</title>
+<link>damitv://hull+city</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs Leeds United[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR] [COLOR orange][B]Sport.1[/B][/COLOR]</title>
 <link>$doregex[get_sxstream]|Referer=https://gooz.aapmains.net/new-stream-embed/&amp;User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:148.0) Gecko/20100101 Firefox/148.0</link>
 <regex>
 <name>get_sxstream</name>
 <expres>source: .*[",'](.*aHR0.*?)[",']</expres>
-<page>https://gooz.aapmains.net/new-stream-embed/63419</page>
+<page>https://gooz.aapmains.net/new-stream-embed/63424</page>
 <referer>https://gooz.aapmains.net/</referer>
 </regex>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
@@ -149,22 +165,22 @@
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs Leeds United[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
-<link>pitsport://104351</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR] [COLOR lime][B]1080p_2[/B][/COLOR]</title>
+<link>pitsport://104356</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs Leeds United[/B][/COLOR] [COLOR lime][B]1080p_3[/B][/COLOR]</title>
-<link>tim://leeds-united-v-aston-villa-401878737</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR] [COLOR lime][B]1080p_3[/B][/COLOR]</title>
+<link>tim://liverpool-v-hull-city-401878733</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
 
 <item>
-<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Aston Villa vs Leeds United[/B][/COLOR] [COLOR lime][B]1080p_4[/B][/COLOR]</title>
-<link>strmfree://soccer/leeds-united-vs-aston-villa</link>
+<title>[COLOR blue][B]PL[/B][/COLOR]:[COLOR white][B]Hull City vs Liverpool[/B][/COLOR] [COLOR lime][B]1080p_4[/B][/COLOR]</title>
+<link>strmfree://soccer/liverpool-vs-hull-city</link>
 <thumbnail>https://i.postimg.cc/gJLs9N8T/image.png</thumbnail>
 <fanart>https://i.postimg.cc/4dc62nR0/image.png</fanart>
 </item>
